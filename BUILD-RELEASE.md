@@ -132,7 +132,7 @@ README 是給「第一次拿到這個資料夾的人」看的，必須包含：
 - 程式啟動只認「進入前景／出現視窗」
 - 不做回滾；失敗預設停住
 
-[1.0.0]: https://github.com/alanchan20121201-prog/CustomTrigger/releases/tag/v1.0.0
+[1.0.0]: https://github.com/alanchan-io/CustomTrigger/releases/tag/v1.0.0
 ```
 
 Engineer 若提供 CHANGELOG 草稿，以他的為準，只補「Download / 驗證方式」段落。
@@ -203,7 +203,7 @@ Linux/macOS/Git Bash：`sha256sum -c SHA256SUMS.txt`。
 本專案以 MIT License 授權，完整條款見隨附的 `LICENSE` 檔案。
 
 ### 原始碼
-https://github.com/alanchan20121201-prog/CustomTrigger
+https://github.com/alanchan-io/CustomTrigger
 ```
 
 ---
@@ -223,14 +223,14 @@ https://github.com/alanchan20121201-prog/CustomTrigger
 
 ```powershell
 # 1. 建 repo（主人已定：公開）
-gh repo create alanchan20121201-prog/CustomTrigger --public --description "Windows 本地規則引擎：自訂觸發器與動作，免安裝、不聯網"
+gh repo create alanchan-io/CustomTrigger --public --description "Windows 本地規則引擎：自訂觸發器與動作，免安裝、不聯網"
 
 # 2. push 原始碼（.gitignore 要排除 bin/ obj/ dist/ data/）
 git init
 git add .
 git commit -m "CustomTrigger v1.0.0"
 git branch -M main
-git remote add origin https://github.com/alanchan20121201-prog/CustomTrigger.git
+git remote add origin https://github.com/alanchan-io/CustomTrigger.git
 git push -u origin main
 
 # 3. 建 Release，附資產
